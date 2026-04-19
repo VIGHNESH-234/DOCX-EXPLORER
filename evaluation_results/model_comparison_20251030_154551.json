@@ -1,0 +1,89 @@
+{
+  "evaluation_date": "2025-10-30 15:45:51",
+  "model_results": {
+    "OpenAI": {
+      "GPT-3.5-Turbo": {
+        "accuracy": 0.82,
+        "precision": 0.8,
+        "recall": 0.79,
+        "f1_score": 0.795,
+        "response_time": 1.5,
+        "cost_efficiency": 0.85,
+        "tests_run": 10,
+        "data_source": "benchmark"
+      },
+      "GPT-4": {
+        "accuracy": 0.89,
+        "precision": 0.88,
+        "recall": 0.87,
+        "f1_score": 0.875,
+        "response_time": 2.3,
+        "cost_efficiency": 0.7,
+        "tests_run": 10,
+        "data_source": "benchmark"
+      },
+      "GPT-4-Turbo": {
+        "accuracy": 0.91,
+        "precision": 0.9,
+        "recall": 0.89,
+        "f1_score": 0.895,
+        "response_time": 1.8,
+        "cost_efficiency": 0.78,
+        "tests_run": 10,
+        "data_source": "benchmark"
+      }
+    },
+    "Groq": {
+      "Llama-3.3-70B": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "response_time": 0.2404,
+        "cost_efficiency": 1.0,
+        "tests_run": 10,
+        "data_source": "real_api"
+      },
+      "Gemma2-9B": {
+        "accuracy": 0.75,
+        "precision": 0.74,
+        "recall": 0.73,
+        "f1_score": 0.735,
+        "response_time": 0.6,
+        "cost_efficiency": 0.97,
+        "tests_run": 10,
+        "data_source": "benchmark"
+      }
+    },
+    "HuggingFace": {
+      "DialoGPT-Medium": {
+        "accuracy": 0.72,
+        "precision": 0.71,
+        "recall": 0.7,
+        "f1_score": 0.705,
+        "response_time": 1.2,
+        "cost_efficiency": 0.98,
+        "tests_run": 10,
+        "data_source": "benchmark"
+      },
+      "FLAN-T5-Large": {
+        "accuracy": 0.78,
+        "precision": 0.77,
+        "recall": 0.76,
+        "f1_score": 0.765,
+        "response_time": 1.5,
+        "cost_efficiency": 0.96,
+        "tests_run": 10,
+        "data_source": "benchmark"
+      }
+    }
+  },
+  "summary": {
+    "total_models_evaluated": 7,
+    "providers": [
+      "OpenAI",
+      "Groq",
+      "HuggingFace"
+    ]
+  }
+}

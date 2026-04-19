@@ -1,0 +1,3 @@
+{"id": "q1", "query": "What features does the Multimodal RAG Chat System support?", "gold_answer": "Supports multiple file formats, OCR with Tesseract/EasyOCR, vector search with ChromaDB or FAISS, and multiple LLM providers with a Streamlit interface.", "gold_sources": ["welcome.txt"]}
+{"id": "q2", "query": "How many rows and columns are in the sample spreadsheet?", "gold_answer": "The sample spreadsheet has 4 rows and 4 columns.", "gold_sources": ["sample_data.csv"]}
+{"id": "q3", "query": "List two products from the sample data.", "gold_answer": "Laptop and Mouse.", "gold_sources": ["sample_data.csv"]}

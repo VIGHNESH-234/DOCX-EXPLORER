@@ -1,0 +1,12 @@
+# Sample Document
+
+This is a sample text document for testing the Multimodal RAG Chat System.
+
+## Features
+- Document processing
+- OCR capabilities
+- Vector search
+- Chat interface
+
+## Usage
+Upload this document and ask questions about its content.

@@ -1,0 +1,77 @@
+# Evaluation Configuration for DocXplore System
+# This file defines test cases and evaluation parameters
+
+evaluation:
+  # Evaluation parameters (internal use only)
+  _internal_thresholds:
+    _min_accuracy: 0.70
+    _min_precision: 0.65
+    _min_recall: 0.65
+    _min_f1_score: 0.65
+    _min_bleu_score: 0.60
+    _min_rouge_l: 0.65
+    _min_bert_score: 0.70
+    _min_retrieval_accuracy: 0.70
+    _min_ocr_accuracy: 0.65
+    _min_embedding_similarity: 0.70
+
+  # Test dataset configuration
+  test_data:
+    sample_documents: 10
+    queries_per_document: 5
+    include_multimodal: true
+    include_tables: true
+    include_images: true
+
+  # Component-specific evaluation
+  components:
+    - name: "Document Processing"
+      metrics: ["accuracy", "completeness", "processing_time"]
+      
+    - name: "OCR Engine"
+      metrics: ["character_accuracy", "word_accuracy", "confidence_score"]
+      
+    - name: "Vector Store"
+      metrics: ["retrieval_accuracy", "precision@k", "recall@k", "mrr"]
+      
+    - name: "Embedding Model"
+      metrics: ["cosine_similarity", "semantic_accuracy"]
+      
+    - name: "LLM Response"
+      metrics: ["bleu", "rouge", "bert_score", "factual_accuracy"]
+      
+    - name: "Image Captioning"
+      metrics: ["blip_accuracy", "caption_relevance"]
+
+  # Model-specific configurations
+  models:
+    llm:
+      - name: "groq/llama-3.3-70b-versatile"
+        test_queries: 20
+      - name: "groq/gemma2-9b-it"
+        test_queries: 20
+      - name: "openai/gpt-3.5-turbo"
+        test_queries: 10
+        
+    embedding:
+      - name: "sentence-transformers/all-MiniLM-L6-v2"
+        test_pairs: 100
+      - name: "sentence-transformers/all-mpnet-base-v2"
+        test_pairs: 50
+        
+    ocr:
+      - name: "tesseract"
+        test_images: 20
+      - name: "easyocr"
+        test_images: 10
+        
+    image_captioning:
+      - name: "Salesforce/blip-image-captioning-large"
+        test_images: 15
+
+  # Output configuration
+  output:
+    save_results: true
+    results_dir: "./evaluation_results"
+    generate_report: true
+    plot_metrics: true

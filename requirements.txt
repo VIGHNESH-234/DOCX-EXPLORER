@@ -1,0 +1,61 @@
+# Core Streamlit and Web Framework
+streamlit>=1.28.0
+streamlit-chat>=0.1.1
+
+# Document Processing
+PyMuPDF>=1.24.0  # PDF processing
+pdfplumber>=0.10.0  # PDF table extraction
+python-docx>=0.8.11  # DOC/DOCX support
+pandas>=1.5.0  # CSV and data handling
+openpyxl>=3.1.0  # Excel support
+
+# OCR and Image Processing
+pytesseract>=0.3.10
+easyocr>=1.7.0
+Pillow>=10.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# AI/ML Libraries
+sentence-transformers>=2.2.2
+transformers>=4.30.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Data Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.20.0
+
+# Vector Storage
+chromadb>=0.4.15
+faiss-cpu>=1.7.4
+
+# LLM APIs
+openai>=1.0.0
+groq>=0.4.0
+requests>=2.31.0
+
+# Text Processing
+tiktoken>=0.5.0
+nltk>=3.8.1
+spacy>=3.7.0
+bert-score>=0.3.13
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+rich>=13.0.0
+tqdm>=4.65.0
+psutil>=5.9.0
+pathlib>=1.0.1
+jiwer>=3.0.0
+
+# Development and Testing
+pytest>=7.4.0
+black>=23.0.0
+flake8>=6.0.0
+
+
+langchain>=0.0.226

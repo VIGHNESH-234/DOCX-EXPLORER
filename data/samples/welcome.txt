@@ -1,0 +1,17 @@
+Welcome to the Multimodal RAG Chat System!
+
+This system allows you to:
+- Upload documents (PDF, DOC/DOCX, CSV, TXT, Images)
+- Extract text, images, and tables from documents
+- Use OCR for scanned documents
+- Chat with your document content using AI
+- Search across multiple content types
+
+Features:
+- Supports multiple file formats
+- OCR capabilities with Tesseract and EasyOCR
+- Vector search with ChromaDB or FAISS
+- Multiple LLM providers (OpenAI, Groq, HuggingFace, Local)
+- Beautiful Streamlit interface
+
+Get started by uploading some documents and asking questions!
